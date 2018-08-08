@@ -3,21 +3,24 @@ Welcome to the Ember-Slider release notes wiki!
 **Version 1.0.3**
 * README update for easy understanding
 
+***
 **Version 1.0.2**
 * Continuous integration in Github repository.
 
+***
 **Version 1.0.1**
 
 No changes
 
+***
 **Version 1.0.0**
 * Added likert scale support
 * Configuration option for 'type' changed from 
  `{type: {closed: true}}` to a more meaningful way `{type: 'closed'}`. 
 * Configuration option 'noValue' is renamed to 'hideValue'
 
-***
 _Note: If you are using a version 0.0.5, then configuration options like 'type' and 'noValue' are deprecated._
 
+***
 **Version 0.0.1 - Version 0.0.5**
 * Basic slider implementation and Github setup.
