@@ -1,5 +1,9 @@
 Welcome to the Ember-Slider release notes wiki!
 
+## Version 1.0.4
+* Minor styling issue fixes.
+* Added screenshots in README
+
 ## Version 1.0.3
 * README update for easy understanding
 
