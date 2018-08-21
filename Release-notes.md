@@ -1,5 +1,14 @@
 Welcome to the Ember-Slider release notes wiki!
 
+## Version 1.0.7
+* Demo URL identifiable for Ember Observer
+
+## Version 1.0.6
+* Setup demo in github pages
+
+## Version 1.0.5
+* No updates. Workaround for npm README fail.
+
 ## Version 1.0.4
 * Minor styling issue fixes.
 * Added screenshots in README
