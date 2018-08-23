@@ -1,5 +1,8 @@
 Welcome to the Ember-Slider release notes wiki!
 
+## Version 1.1.0
+* Ability to generate code for customised sliders using ember generators
+
 ## Version 1.0.7
 * Demo URL identifiable for Ember Observer
 
