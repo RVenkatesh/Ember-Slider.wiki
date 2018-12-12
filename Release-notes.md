@@ -1,5 +1,8 @@
 Welcome to the Ember-Slider release notes wiki!
 
+## Version 1.1.3
+* Upgrade to Ember source v3.5.1
+
 ## Version 1.1.0
 * Ability to generate code for customised sliders using ember generators
 
