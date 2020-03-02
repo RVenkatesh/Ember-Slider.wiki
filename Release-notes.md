@@ -1,5 +1,11 @@
 Welcome to the Ember-Slider release notes wiki!
 
+## Version 1.2.0
+* Removes compass compiler dependency
+
+## Version 1.1.5
+* Upgrade to Ember source v3.15.0
+
 ## Version 1.1.3
 * Upgrade to Ember source v3.5.1
 
