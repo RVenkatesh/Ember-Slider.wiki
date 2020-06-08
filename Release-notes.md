@@ -1,5 +1,8 @@
 Welcome to the Ember-Slider release notes wiki!
 
+## Version 1.2.1
+* Merge security fixes added by dependabot
+
 ## Version 1.2.0
 * Removes compass compiler dependency
 
